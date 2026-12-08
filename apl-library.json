@@ -1,0 +1,20 @@
+{
+  "name": "elasticquery_dsl_py",
+  "package": "elasticquery-dsl-py",
+  "version": "1.0.0",
+  "title": "مكتبة elasticquery_dsl_py — مكتبة elasticquerydsl للغة APL للغة APL",
+  "description": "مكتبة elasticquerydsl للغة APL. كلمات عربية للغة APL تلف حزمة elasticquerydsl.",
+  "entry": "elasticquery_dsl_py_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "elasticquery-dsl-py"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "elasticquery_dsl_py"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-elasticquery_dsl_py"
+}
