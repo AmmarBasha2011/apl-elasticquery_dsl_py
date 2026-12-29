@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة elasticquery_dsl_py للغة APL
 
 مكتبة elasticquerydsl للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `elasticquerydsl`.
